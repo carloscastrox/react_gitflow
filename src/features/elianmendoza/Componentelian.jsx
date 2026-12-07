@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import imgelian from '../../assets/imgelian.jpg'
 
 const styles = {
   card: {
@@ -59,7 +60,7 @@ export const ComponentElian = () => {
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
     >
-      <img style={styles.foto} src="/src/assets/imgelian.jpg" alt="Foto de Elian" />
+      <img style={styles.foto} src={imgelian} alt="Foto de Elian" />
       <h1 style={styles.nombre}>Elian Mendoza</h1>
       <p style={styles.programa}>ADSO</p>
       <p style={styles.ambiente}>Ambiente 703</p>
